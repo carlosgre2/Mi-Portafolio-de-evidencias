@@ -71,6 +71,7 @@ body {
     transition: transform 1s;
 }
 
+
 /* Efecto hover en las imágenes */
 .img-gallery img:hover{
     transform: scale(1.2);
@@ -146,6 +147,17 @@ div button{
     cursor: pointer;
     transition: transform 1s;
 }
+
+.img-gallery2 iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    display: block;
+}
+
+
+
+
 /* CARRUCEL*/
 .linea-decorativa {
     border: none;
