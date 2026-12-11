@@ -1,31 +1,34 @@
 /* Header*/
 
 /*----------------------------- Estilos del Título principal ------------------------------------------------------------------------*/
-.cabeza{
-    background-color: #7ef286;
-    text-align: center;
+header h1 {
+    background-color: #131A2A;
+    border-bottom: 1px solid #1E293B;
+    color: #F8FAFC;
+    text-align: center;      /* Centra el texto correctamente */
     margin: 0;               /* O el margen que prefieras */
-    padding: 20px;
+    padding: 20px;           /* Un padding normal y equilibrado */
     font-family: fantasy;
     font-weight: 200;
 }
 
-nav {
-    background-color: cadetblue;
-    padding: 10px 0px;
+
+nav{
+    background-color: #131A2A;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding: 10px 90px;
 }
 
-nav img{
+nav img {
     width: 100px;
     height: 100px;
-    object-fit: contain;
+    object-fit: contain; /*sirve para que no se deforme la imagen */
 }
 
 nav a {
-    color:rgb(163, 54, 54);
+    color: #94A3B8;
     text-decoration: none;
     font-weight: 500;
     font-family :fantasy;
@@ -34,13 +37,12 @@ nav a {
     padding: 11px 10px;
 }
 nav a:hover {
-    color: #3B82F6; /* Al pasar el mouse, cambiará de negro a azul de forma gradual en 0.9 segundos */
+    color: #06B6D4; /* Al pasar el mouse, cambiará de negro a azul de forma gradual en 0.9 segundos */
 }
 
 nav div{
     background-color: none;
 }
-
 
 /* Galerria*/
 * {
@@ -50,8 +52,9 @@ nav div{
 }
 
 body {
-    background: #eef4ef;
+    background-color: #0B0F19;
     font-family: sans-serif;
+    color: #F8FAFC;
 }
 
 
@@ -77,6 +80,10 @@ body {
 }
 
 h1{
+    text-align: center;
+}
+
+h2{
     text-align: center;
 }
 

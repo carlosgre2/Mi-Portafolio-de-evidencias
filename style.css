@@ -1,5 +1,11 @@
+body{
+    background-color: #0B0F19;
+}
+
 header h1 {
-    background-color: #bbd1f4;
+    background-color: #131A2A;
+    border-bottom: 1px solid #1E293B;
+    color: #F8FAFC;
     text-align: center;      /* Centra el texto correctamente */
     margin: 0;               /* O el margen que prefieras */
     padding: 20px;           /* Un padding normal y equilibrado */
@@ -8,7 +14,7 @@ header h1 {
 }
 /* --------------------------------------------*/
 nav{
-    background-color: beige;
+    background-color: #131A2A;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -22,7 +28,7 @@ nav img {
 }
 
 nav a {
-    color:rgb(163, 54, 54);
+    color: #94A3B8;
     text-decoration: none;
     font-weight: 500;
     font-family :fantasy;
@@ -31,17 +37,18 @@ nav a {
     padding: 11px 10px;
 }
 nav a:hover {
-    color: #3B82F6; /* Al pasar el mouse, cambiará de negro a azul de forma gradual en 0.9 segundos */
+    color: #06B6D4; /* Al pasar el mouse, cambiará de negro a azul de forma gradual en 0.9 segundos */
 }
 
 nav div{
     background-color: none;
 }
-/* --------------------------------------------*/
+/* 
 aside{
-    background-color: aquamarine;
+    background-color: #131A2A 1px solid #1E293B;
     height: 540px;
     width: 320px;
+    border-radius: 12px;
 }
 
 aside img {
@@ -49,7 +56,7 @@ aside img {
     height: 480px;
     margin: 1%;
 }
-/*
+
 .contenedor1{
     display: flex;
     justify-content:space-between; 
@@ -57,20 +64,15 @@ aside img {
     padding: 20px;
     text-align: center;
 }
-*/
+
 section{
     background-color: cadetblue;
     padding: 20px;
 }
+*/
 
-.linea-decorativa {
-    border: none;
-    height: 1px;
-    background-color: #0EA5E9; /* Color azul estilo turquesa */
-    width: 40%;                /* Ancho parcial para que se vea elegante y corta */
-    margin: 0 auto 10px auto;  /* Centra la línea horizontalmente y deja espacio abajo */
-}
-/* --------------------------------------------*/
+
+/* -----------------SECTION DESCRIPCION Y CARD---------------------------*/
 .linea-decorativa2 {
     border: none;
     height: 1px;
@@ -78,10 +80,81 @@ section{
     width: 70%;                /* Ancho parcial para que se vea elegante y corta */
     margin: 0 auto 10px auto;  /* Centra la línea horizontalmente y deja espacio abajo */
 }
-
-h1{
-    text-align: center;
+.section1 {
+  max-width: 1140px;
+  margin: 0 auto;          /* Centra todo el bloque en la página */
+  padding: 24px 16px;
+  display: flex;           /* Coloca texto y card uno al lado del otro */
+  align-items: center;     /* Centra verticalmente respecto al bloque más alto */
+  gap: 24px;               /* Separación entre columnas */
+  flex-wrap: wrap;         /* Baja la card en pantallas pequeñas */
 }
+
+.soy {
+  flex: 1 1 320px;         /* Crece para llenar espacio y se adapta sin altura fija */
+  background-color: #131A2A ;
+  border: 1px solid #1E293B;
+  padding: 32px;
+  border-radius: 15px;
+}
+
+.linea-decorativa {
+    border: none;
+    height: 1px;
+    background-color: #0EA5E9; /* Color azul estilo turquesa */
+    width: 70%;                /* Ancho parcial para que se vea elegante y corta */
+    margin: 0 auto 10px auto;  /* Centra la línea horizontalmente y deja espacio abajo */
+}
+
+.soy h1 {
+  line-height: 1.6;
+  text-align: center;
+  color: #06B6D4;
+  margin-top: 0;
+}
+
+.soy p {
+  color: #ffffff;          /* Más contraste sobre fondo azul claro; usa #E2E8F0 si oscureces el fondo */
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+.Cuadro {
+  flex: 0 1 320px;         /* Ancho base limpio para la tarjeta */
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #131A2A;
+  color: #F8FAFC;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;           /* Ajusta a tu gusto */
+  object-fit: cover;       /* Evita que la foto se aplaste o estire */
+  display: block;
+  padding: 12px;
+  border-radius: 22px;     /* Redondeo interior si mantienes padding alrededor de la foto */
+}
+
+.descrip {
+  padding: 16px 20px 20px;
+}
+/* --------------------------------------------*/
+
+/* -----------------------SECTION CARRUSEL---------------------*/
+
+.section2 h1{
+    text-align: center;
+    color: #F8FAFC;
+}
+
 
 /* Limita el ancho máximo de todo el carrusel en la pantalla */
 .carousel {
@@ -100,18 +173,15 @@ h1{
 .carousel-item p{
     color: rgb(255, 255, 24);
 }
+/* -------------------------------------------------------------------------------------------------------------------*/
 
-.card {
-    max-width: 350px;  /* Controlas el ancho de la tarjeta */
-    border-radius: 15px; /* Redondeas las esquinas */
-    overflow: hidden;
-    margin: 10px; /* El "auto" a los lados empuja la tarjeta exactamente hacia el centro */
+
+.contactos h1{
+    background-color: #131A2A;
+    text-align: center;
+    color: #F8FAFC;
 }
 
-.card img {
-    height: 300px;   
-    padding: 20px;  /* Controlas la altura de la imagen de la tarjeta */
-}
 
 @media (max-width: 768px) {
     h1 {
