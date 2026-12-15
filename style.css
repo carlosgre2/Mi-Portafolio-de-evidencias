@@ -1,17 +1,25 @@
+
 body{
     background-color: #0B0F19;
 }
-
-header h1 {
-    background-color: #131A2A;
-    border-bottom: 1px solid #1E293B;
-    color: #F8FAFC;
-    text-align: center;      /* Centra el texto correctamente */
-    margin: 0;               /* O el margen que prefieras */
-    padding: 20px;           /* Un padding normal y equilibrado */
-    font-family: fantasy;
-    font-weight: 200;
+header{
+display: flex;
+  flex-wrap: wrap;        /* Acomoda los botones en varias líneas si la ventana es chica */
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
 }
+header img{
+  display: block;
+  width: 540px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  image-rendering: pixelated;
+  align-items: center;
+  justify-content: center;
+}
+
 /* --------------------------------------------*/
 nav{
     background-color: #131A2A;
@@ -20,11 +28,67 @@ nav{
     justify-content: space-between;
     padding: 10px 90px;
 }
+.logotipo1 {
+    width: 150px;
+    height: 150px;
+    object-fit: contain; /*sirve para que no se deforme la imagen */
+    image-rendering: pixelated;
+}
+
 
 nav img {
-    width: 100px;
-    height: 100px;
+    width: 150px;
+    height: 150px;
     object-fit: contain; /*sirve para que no se deforme la imagen */
+    image-rendering: pixelated;
+}
+
+
+.enlace {
+  display: flex;
+  flex-wrap: wrap;        /* Acomoda los botones en varias líneas si la ventana es chica */
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.enlace a {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.enlace a img {
+  display: block;
+  width: 270px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.enlace a:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+@media (max-width: 600px) {
+  nav {
+    justify-content: center;
+  }
+
+  .enlace {
+    gap: 10px;
+  }
+
+  .enlace a img {
+    width: 180px;        
+  }
 }
 
 nav a {
@@ -32,9 +96,9 @@ nav a {
     text-decoration: none;
     font-weight: 500;
     font-family :fantasy;
-    font-size: 20px;
+    font-size: 40px;
     transition: color 0.3s ease;
-    padding: 11px 10px;
+    padding: 21px 21px;
 }
 nav a:hover {
     color: #06B6D4; /* Al pasar el mouse, cambiará de negro a azul de forma gradual en 0.9 segundos */
@@ -43,6 +107,9 @@ nav a:hover {
 nav div{
     background-color: none;
 }
+
+
+
 /* 
 aside{
     background-color: #131A2A 1px solid #1E293B;
