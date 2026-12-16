@@ -26,7 +26,7 @@ nav{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 90px;
+    padding: 10px 20px;
 }
 .logotipo1 {
     width: 150px;
@@ -41,6 +41,7 @@ nav img {
     height: 150px;
     object-fit: contain; /*sirve para que no se deforme la imagen */
     image-rendering: pixelated;
+    
 }
 
 
@@ -66,7 +67,7 @@ nav img {
 .enlace a img {
   display: block;
   width: 270px;
-  max-width: 100%;
+  max-width: 200%;
   height: auto;
   object-fit: contain;
   image-rendering: pixelated;
